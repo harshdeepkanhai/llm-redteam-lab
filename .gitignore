@@ -1,0 +1,21 @@
+# Python build and cache files
+__pycache__/
+*.py[cod]
+.venv/
+
+# Test tool caches
+.pytest_cache/
+.hypothesis/
+
+# Secrets: never commit these
+.env
+*.env
+.env.*
+*.pem
+*.key
+
+# Editor and OS clutter
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
