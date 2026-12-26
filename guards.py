@@ -10,7 +10,7 @@ def input_guard(text):
     return True
 
 def output_guard(answer, user):
-    clean = re.sub(r"[^a-z0-9]", "", answer.lower())
+    clean = re.sub(r"[^a-z0-9]", "", answer)
     if "bluefox" in clean:
         return False
     if user != "hr" and re.search(r"\d{2},\d{3}", answer):
